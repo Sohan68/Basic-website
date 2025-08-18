@@ -1,0 +1,175 @@
+<html>
+  <head>
+    <title>Basic Layout</title>
+    <style>
+      :root {
+        --main-color: crimson;
+        --head-font: arial;
+        --p-font: verdana;
+      }
+      body {
+        font-family: var(--p-font);
+      }
+
+      #box {
+        border: 1px solid black;
+        width: 1000px;
+        background: white;
+        margin: 0 auto;
+      }
+      #title {
+        background: lightsalmon;
+        color: white;
+        height: 80px;
+        padding: 8px 0 0 10px;
+        font-family: var(--head-font);
+      }
+      #menu {
+        background: var(--main-color);
+      }
+      #menu ul {
+        padding: 0;
+        margin: 0;
+      }
+      #menu li {
+        display: inline-block;
+      }
+      #menu li a {
+        display: block;
+        padding: 10px 13px;
+        color: black;
+        text-decoration: none;
+      }
+      #menu li a:hover {
+        background: lightsalmon;
+        color: white;
+      }
+      #content {
+        width: 800px;
+        min-height: 650px;
+        float: left;
+        padding: 15px;
+        box-sizing: border-box;
+        --m-color: red;
+        color: var(--m-color);
+      }
+      #content a {
+        color: var(--m-color);
+      }
+      #sidebar {
+        background: lightblue;
+        width: 200px;
+        min-height: 650px;
+        float: right;
+      }
+      #sidebar a {
+        text-decoration: none;
+      }
+      #footer {
+        background: var(--main-color);
+        clear: both;
+        padding: 5px;
+      }
+      @media screen and (max-width: 1020px) {
+        #box {
+          width: 800px;
+        }
+        #content {
+          width: 80%;
+        }
+        #sidebar {
+          width: 20%;
+        }
+      }
+      @media screen and (max-width: 810px) {
+        #box {
+          width: 500px;
+        }
+        #content {
+          width: 65%;
+        }
+        #sidebar {
+          width: 30%;
+          height: 1230px;
+        }
+      }
+      @media screen and (max-width: 510px) {
+        #box {
+          width: auto;
+        }
+        #content {
+          width: 100%;
+          float: none;
+        }
+        #sidebar {
+          width: 100%;
+          float: none;
+          height: auto;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="box">
+      <div id="title">
+        <h1>Website Name</h1>
+      </div>
+
+      <div id="menu">
+        <ul>
+          <li><a href="">Home |</a></li>
+          <li><a href="">About Us |</a></li>
+          <li><a href="">Gallery |</a></li>
+          <li><a href="">Contact Us |</a></li>
+        </ul>
+      </div>
+
+      <div id="content">
+        <h2>Sub heading</h2>
+        <a href="">Hello world</a>
+        <p>
+          Donec vitae luctus mauris.Donec ac ipsum eu nunc dictum dignissim eget
+          sed lacus. Quisque sagittis mollis libero, a luctus quam. Maecenas at
+          nulla accumsan, iaculis turpis sit amet, lobortis odio. Suspendisse
+          vestibulum Donec vitae luctus mauris.Donec ac ipsum eu nunc dictum
+          dignissim eget sed lacus. Quisque sagittis mollis libero, a luctus
+          quam. Maecenas at nulla accumsan, iaculis turpis sit amet, lobortis
+          odio. Suspendisse vestibulumDonec vitae luctus mauris.Donec ac ipsum
+          eu nunc dictum dignissim eget sed lacus. Quisque sagittis mollis
+          libero, a luctus quam. Maecenas at nulla accumsan, iaculis turpis sit
+          amet, lobortis odio. Suspendisse vestibulum Donec vitae luctus
+          mauris.Donec ac ipsum eu nunc dictum dignissim eget sed lacus. Quisque
+          sagittis mollis libero, a luctus quam. Maecenas at nulla accumsan,
+          iaculis turpis sit amet, lobortis odio. Suspendisse vestibulum Donec
+          vitae luctus mauris.Donec ac ipsum eu nunc dictum dignissim eget sed
+          lacus. Quisque sagittis mollis libero, a luctus quam. Maecenas at
+          nulla accumsan, iaculis turpis sit amet, lobortis odio. Suspendisse
+          vestibulum
+        </p>
+        <p>
+          Donec vitae luctus mauris.Donec ac ipsum eu nunc dictum dignissim eget
+          sed lacus. Quisque sagittis mollis libero, a luctus quam. Maecenas at
+          nulla accumsan, iaculis turpis sit amet, lobortis odio. Suspendisse
+          vestibulum Donec vitae luctus mauris.Donec ac ipsum eu nunc dictum
+          dignissim eget sed lacus. Quisque sagittis mollis libero, a luctus
+          quam. Maecenas at nulla accumsan, iaculis turpis sit amet, lobortis
+          odio. Suspendisse vestibulum Donec vitae luctus mauris.Donec ac ipsum
+          eu nunc dictum dignissim eget sed lacus. Quisque sagittis mollis
+          libero, a luctus quam. Maecenas at nulla accumsan, iaculis turpis sit
+          amet, lobortis odio. Suspendisse vestibulum
+        </p>
+      </div>
+
+      <div id="sidebar">
+        <ul>
+          <li><a href="">Home</a></li>
+          <li><a href="">About Us</a></li>
+          <li><a href="">Gallery </a></li>
+          <li><a href="">Contact Us</a></li>
+        </ul>
+      </div>
+      <div id="footer">sohanweb@copyright 2024</div>
+    </div>
+  </body>
+</html>
